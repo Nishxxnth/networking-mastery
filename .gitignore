@@ -1,0 +1,5 @@
+*.pcapng
+*.pcap
+__pycache__/
+*.out
+.vscode/
